@@ -1,0 +1,110 @@
+{
+    "common": {
+        "name": "eventtests",
+        "version": "0.0.1",
+        "news": {
+            "0.0.1": {
+                "en": "initial release",
+                "de": "Erstveröffentlichung",
+                "ru": "Начальная версия",
+                "pt": "lançamento inicial",
+                "nl": "Eerste uitgave",
+                "fr": "Première version",
+                "it": "Versione iniziale",
+                "es": "Versión inicial",
+                "pl": "Pierwsze wydanie",
+                "uk": "Початкова версія",
+                "zh-cn": "首次出版"
+            }
+        },
+        "titleLang": {
+            "en": "Event Test fuer Aenderungen von Objekten",
+            "de": "Eventtest für Änderungen von Objekten",
+            "ru": "Тестирование событий для Aenderungen von Objekten",
+            "pt": "Teste de evento para Aenderungen von Objekten",
+            "nl": "Evenement Test fuer Aendrungen von Objekten",
+            "fr": "Test d'événement pour les livraisons d'objets",
+            "it": "Event Test fuer Aenderungen von Objekten",
+            "es": "Prueba de evento fuer Aenderungen von Objekten",
+            "pl": "Wydarzenie Test fuer Aenderungen von Objekten",
+            "uk": "Подія Test fuer Aenderungen von Objekten",
+            "zh-cn": "对象发生事件测试"
+        },
+        "desc": {
+            "en": "Event Test fuer Aenderungen von Objekten",
+            "de": "Eventtest für Änderungen von Objekten",
+            "ru": "Тестирование событий для Aenderungen von Objekten",
+            "pt": "Teste de evento para Aenderungen von Objekten",
+            "nl": "Evenement Test fuer Aendrungen von Objekten",
+            "fr": "Test d'événement pour les livraisons d'objets",
+            "it": "Event Test fuer Aenderungen von Objekten",
+            "es": "Prueba de evento fuer Aenderungen von Objekten",
+            "pl": "Wydarzenie Test fuer Aenderungen von Objekten",
+            "uk": "Подія Test fuer Aenderungen von Objekten",
+            "zh-cn": "对象发生事件测试"
+        },
+        "authors": [
+            "christianh17 <github@familie-herrmann.de>"
+        ],
+        "keywords": [
+            "Test Performance"
+        ],
+        "licenseInformation": {
+            "type": "free",
+            "license": "MIT"
+        },
+        "platform": "Javascript/Node.js",
+        "icon": "eventtests.png",
+        "enabled": true,
+        "extIcon": "https://raw.githubusercontent.com/christianh17/ioBroker.eventtests/main/admin/eventtests.png",
+        "readme": "https://github.com/christianh17/ioBroker.eventtests/blob/main/README.md",
+        "loglevel": "info",
+        "tier": 3,
+        "mode": "daemon",
+        "type": "logic",
+        "compact": true,
+        "connectionType": "local",
+        "dataSource": "push",
+        "adminUI": {
+            "config": "none"
+        },
+        "supportCustoms": true,
+        "dependencies": [
+            {
+                "js-controller": ">=6.0.11"
+            }
+        ],
+        "globalDependencies": [
+            {
+                "admin": ">=7.0.23"
+            }
+        ]
+    },
+    "native": {
+        "subscribe": true
+    },
+    "objects": [],
+    "instanceObjects": [
+        {
+            "_id": "info",
+            "type": "channel",
+            "common": {
+                "name": "Information"
+            },
+            "native": {}
+        },
+        {
+            "_id": "info.connection",
+            "type": "state",
+            "common": {
+                "role": "indicator.connected",
+                "name": "Device or service connected",
+                "type": "boolean",
+                "read": true,
+                "write": false,
+                "def": false
+            },
+            "native": {}
+        }
+    ]
+}

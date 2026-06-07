@@ -1,0 +1,49 @@
+{
+    "expert": "yes",
+    "cli": false,
+    "adapterName": "eventtests",
+    "title": "Event Test fuer Aenderungen von Objekten",
+    "keywords": [
+        "Test Performance"
+    ],
+    "contributors": "",
+    "features": [
+        "adapter"
+    ],
+    "adminFeatures": [
+        "custom"
+    ],
+    "type": "logic",
+    "startMode": "daemon",
+    "connectionType": "local",
+    "dataSource": "push",
+    "connectionIndicator": "yes",
+    "adapterSettings": [
+        {
+            "key": "subscribe",
+            "label": "Subscribe foreign state",
+            "inputType": "checkbox",
+            "defaultValue": true
+        }
+    ],
+    "language": "JavaScript",
+    "nodeVersion": "20",
+    "adminUi": "none",
+    "releaseScript": "yes",
+    "indentation": "Space (4)",
+    "quotes": "single",
+    "tools": [
+        "ESLint",
+        "type checking"
+    ],
+    "eslintConfig": "official",
+    "authorName": "christianh17",
+    "authorGithub": "christianh17",
+    "authorEmail": "github@familie-herrmann.de",
+    "gitRemoteProtocol": "HTTPS",
+    "license": "MIT License",
+    "dependabot": "no",
+    "description": "Event Test fuer Aenderungen von Objekten",
+    "target": "github",
+    "creatorVersion": "3.1.5"
+}
